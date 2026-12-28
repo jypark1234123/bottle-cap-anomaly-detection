@@ -1,0 +1,45 @@
+# Private inputs, outputs and cache must stay local.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+runs/
+private_photos/
+public_verification/
+public_test_cache/
+internal_work/
+data/
+datasets/
+.cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.zip
+*.log
+*.csv
+*.json
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+# Only include the two consented demo sets.
+!examples/DEMO001/normal/ref_0[1-4].webp
+!examples/DEMO001/inspection/*_01.webp
+!examples/DEMO001/detections/*_01.jpg
+!examples/DEMO002/normal/ref_0[1-4].webp
+!examples/DEMO002/inspection/*_01.webp
+!examples/DEMO002/detections/*_01.jpg
+
+# Local installation retry artifacts
+wheelhouse/
+download_constraints.txt
